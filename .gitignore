@@ -1,0 +1,10 @@
+# virtual environment: rebuilt from requirements.txt, never committed
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Mac and Excel junk
+.DS_Store
+~$*.xlsx
