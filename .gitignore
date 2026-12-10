@@ -5,6 +5,9 @@
 __pycache__/
 *.pyc
 
+# SQLite database created in Step 4 (it's output, not source)
+*.db
+
 # Mac and Excel junk
 .DS_Store
 ~$*.xlsx
