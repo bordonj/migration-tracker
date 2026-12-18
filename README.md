@@ -14,5 +14,5 @@ _TBD_
 
 ## Status
 - [x] Step 0: environment setup
-- [ ] Step 1: read and inspect data
-- [ ] ...
+- [x] Step 1: read and inspect data
+- [x] Step 2: cleaning + validation 
